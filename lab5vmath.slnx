@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab5vmath/lab5vmath.vcxproj" Id="acf1c28b-dda5-447c-8d0c-b368fe1a7cf1" />
+</Solution>
